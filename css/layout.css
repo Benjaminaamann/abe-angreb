@@ -82,3 +82,141 @@ footer ul {
     grid-template-columns: 1fr 1fr 1fr;
   }
 }
+
+/* ============================================
+   INTRODUCTION PAGE SPECIFIC LAYOUT
+   ============================================ */
+
+#introduction main {
+  grid-template-columns: 1fr;
+  grid-template-rows: auto auto 1fr;
+  max-width: 1400px;
+  padding: 40px 20px;
+}
+
+.title-section {
+  text-align: center;
+  margin-bottom: 40px;
+  grid-column: 1 / -1;
+}
+
+.content-wrapper {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+/* Responsive: Sta cards på små skærme */
+@media (max-width: 1024px) {
+  .content-wrapper {
+    flex-direction: column;
+  }
+
+  .ape-card,
+  .info-card {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .content-wrapper {
+    gap: 20px;
+  }
+
+  #introduction main {
+    padding: 20px 10px;
+  }
+}
+
+/* ============================================
+   INTRODUCTION PAGE - HEADER & FOOTER FIX
+   ============================================ */
+
+/* Header fix for introduction page */
+#introduction header {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+#introduction #logotype-wrapper {
+  width: 100%;
+  padding: 15px 20px;
+}
+
+#introduction header nav {
+  width: 100%;
+  padding: 10px 20px;
+}
+
+#introduction header nav ul {
+  width: 100%;
+  max-width: none;
+  justify-content: flex-end;
+  gap: 15px;
+}
+
+/* ============================================
+   INTRODUCTION PAGE - HEADER & FOOTER FIX
+   ============================================ */
+
+/* Header fix for introduction page */
+#introduction header {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+#introduction #logotype-wrapper {
+  width: 100%;
+  padding: 15px 20px;
+}
+
+#introduction header nav {
+  width: 100%;
+  padding: 10px 20px;
+}
+
+#introduction header nav ul {
+  width: 100%;
+  max-width: none;
+  justify-content: flex-end;
+  gap: 15px;
+}
+
+/* Footer fix for introduction page */
+#introduction footer {
+  margin-top: 60px;
+  padding: 30px 20px;
+  background-color: var(--color-head-bg);
+  width: 100%;
+}
+
+#introduction footer nav {
+  display: flex;
+  justify-content: center;
+}
+
+#introduction footer ul {
+  flex-direction: row;
+  justify-content: center;
+  gap: 30px;
+  padding: 0;
+  width: auto;
+}
+
+#introduction footer ul li a {
+  color: var(--color-text-inverted);
+  font-size: 1rem;
+}
+
+/* Sticky footer */
+#introduction {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+#introduction main {
+  flex-grow: 1;
+}

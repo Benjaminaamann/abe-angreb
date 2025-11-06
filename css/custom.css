@@ -1,44 +1,48 @@
 :root {
   /* Colours */
-  --color-bg: #fceb94; /* page background /*
+  --color-bg: #fff3b6; /* ÆNDRET: Din gule baggrund */
 
   /* Header */
-  --color-head-bg: #ff4b00;
+  --color-head-bg: #000000; /* ÆNDRET: Sort header */
 
   /* Logotype */
   --color-logotype-bg: #000;
-  --color-text-logotype: #fffae2;
+  --color-text-logotype: #fff3b6; /* ÆNDRET: Gul tekst */
   --font-logotype-size: 2rem;
 
   /* Global menu */
-  --color-menu-bg: #6f90eb;
+  --color-menu-bg: #6699ff; /* ÆNDRET: Blå navigation */
+
   /* Links */
-  --color-link-bg: #fffae2;
-  --color-link-hover: #ffffff; /* used */
-  --color-link-active: #dbe2f5; /* used */
-  --border-radius-links: 37px;
+  --color-link-bg: #6699ff; /* ÆNDRET: Blå knapper */
+  --color-link-hover: #5588ee; /* ÆNDRET: Mørkere blå hover */
+  --color-link-active: #4477dd;
+  --border-radius-links: 8px; /* ÆNDRET: Mindre runde hjørner */
 
   /* Headlines og rubrik */
-  --font-h1-size: 2rem;
-  --font-sub1-size: 2rem;
+  --font-h1-size: 2.5rem; /* ÆNDRET: Større overskrifter */
+  --font-sub1-size: 1.2rem;
   --font-h2-size: 2rem;
   --font-h3-size: 1.5rem;
   --color-headline-bg: #000;
-  --color-headline-text-page: #fffae2;
+  --color-headline: #000; /* RETTET: Tilføjet manglende kolon */
 
   /* Tekst */
   --color-text: #000;
-  --color-text-inverted: #fffae2;
+  --color-text-inverted: #ffffff;
+  --color-text-secondary: #333333; /* NY: Sekundær tekst farve */
 
-  /*  Marginer */
+  /* Marginer */
   --margin-head-bottom: 20px;
 
   /* Borders */
-  --border-radius: 12px;
+  --border-radius: 20px; /* ÆNDRET: Mere runde hjørner til cards */
 
   /* Cards */
   --color-card-bg: #fff;
-  --color-cta-card-bg: #ff4b00;
+  --color-cta-card-bg: #4caf50; /* ÆNDRET: Grøn til abe-kort */
+  --color-card-ape: #4caf50; /* NY: Specifik abe-kort farve */
+
   /* news-cards */
   --color-news-bg: #fffae2;
   --color-news-bg-inverted: #dbe2f5;
@@ -46,24 +50,30 @@
   --color-cta-newscard-bg-inverted: #6f90eb;
 
   /* Fonts */
-  --font-family-sans: "Rubik", ui-sans-serif;
+  --font-family-sans: "Rubik", Arial, sans-serif; /* ÆNDRET: Tilføjet fallback */
   --font-weight-light: 300;
   --font-weight-regular: 400;
   --font-weight-medium: 500;
   --font-weight-bold: 700;
 
   /* Text sizes */
-  --logotype-size: 1rem;
-  --headline1-size: 2rem;
-  --headline2-size: 1.5rem;
-  --headline3-size: 1rem;
-  --bodytext-size: 1rem;
-  --cta-text-size: 1rem;
+  --logotype-size: 2rem;
+  --headline1-size: 2.5rem;
+  --headline2-size: 2rem;
+  --headline3-size: 1.5rem;
+  --bodytext-size: 1.1rem; /* ÆNDRET: Lidt større tekst */
+  --cta-text-size: 1.1rem;
   --followup-text-size: 1rem;
   --form-submit-size: 1rem;
 
   /* Infographics */
   --color-info-bg: #676161;
-  --color-infobox-1-bg: #cfcec6;
-  --color-infobox-2-bg: #fff;
+  --color-infobox-1-bg: #fff9c4; /* ÆNDRET: Gul highlight box */
+  --color-infobox-2-bg: #c8e6c9; /* ÆNDRET: Grøn highlight box */
+  --color-infobox-1-border: #fbc02d; /* NY: Gul border */
+  --color-infobox-2-border: #4caf50; /* NY: Grøn border */
+
+  /* Buttons */
+  --color-btn-green: #2e7d32; /* NY: Grønne knapper */
+  --color-btn-green-hover: #1b5e20; /* NY: Grøn hover */
 }
