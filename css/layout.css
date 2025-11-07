@@ -185,38 +185,3 @@ footer ul {
 }
 
 /* Footer fix for introduction page */
-#introduction footer {
-  margin-top: 60px;
-  padding: 30px 20px;
-  background-color: var(--color-head-bg);
-  width: 100%;
-}
-
-#introduction footer nav {
-  display: flex;
-  justify-content: center;
-}
-
-#introduction footer ul {
-  flex-direction: row;
-  justify-content: center;
-  gap: 30px;
-  padding: 0;
-  width: auto;
-}
-
-#introduction footer ul li a {
-  color: var(--color-text-inverted);
-  font-size: 1rem;
-}
-
-/* Sticky footer */
-#introduction {
-  display: flex;
-  flex-direction: column;
-  min-height: 100vh;
-}
-
-#introduction main {
-  flex-grow: 1;
-}

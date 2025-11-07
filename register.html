@@ -32,11 +32,113 @@
     <main>
       <h1>INDBERET</h1>
       <section id="form-section">
-        <article id="form-info">
-          <h2>Overskrift</h2>
-          <p>Tekst</p>
-        </article>
-        <form id="webform"></form>
+     <article id="form-info">
+  <h2>ABE-NØDSITUATION RAPPORTERING</h2>
+  <p>Har du observeret mistænkelig abe-aktivitet? Udfyld formularen omgående!</p>
+  <p>Alle felter </strong> er påkrævet.</p>
+  <p>Din rapport vil blive behandlet af vores nød-respons team inden for 5 minutter.</p>
+  <p><strong>⚠️ Ved akut fare - ring 112!</strong></p>
+</article>
+        <form id="webform">
+          <!-- 1. NAVN -->
+          <div class="form-group">
+            <label for="name">Fulde navn *</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Indtast dit navn"
+              required
+            />
+          </div>
+
+          <!-- 2. EMAIL -->
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="din@email.dk"
+              required
+            />
+          </div>
+
+          <!-- 3. RISIKO-NIVEAU (RADIO BUTTONS) -->
+          <div class="form-group">
+            <label>Risiko-niveau: *</label>
+            <div class="radio-group">
+              <label class="radio-label">
+                <input type="radio" name="risk" value="lav" required />
+                <span class="risk-low">Lav risiko</span> - Abe set i området
+              </label>
+
+              <label class="radio-label">
+                <input type="radio" name="risk" value="mellem" />
+                <span class="risk-medium">Mellem risiko</span> - Abe har taget
+                mad
+              </label>
+
+              <label class="radio-label">
+                <input type="radio" name="risk" value="høj" required />
+                <span class="risk-high">HØJ RISIKO</span> - Abe-angreb i gang!
+              </label>
+            </div>
+          </div>
+
+          <!-- 4. ABE-TYPE (SELECT DROPDOWN) -->
+          <div class="form-group">
+            <label for="ape-type">Vælg abe-type: *</label>
+            <select id="ape-type" name="ape-type" required>
+              <option value="">-- Vælg abe-type --</option>
+              <option value="telepati">Telepati-abe</option>
+              <option value="intelligens">Intelligens-abe</option>
+              <option value="hacking">Hacker-abe</option>
+              <option value="styrke">Styrke-abe</option>
+              <option value="hastighed">Hastigheds-abe</option>
+              <option value="strategi">Strategi-abe</option>
+              <option value="teknologi">Teknologi-abe</option>
+              <option value="kamuflage">Kamuflage-abe</option>
+            </select>
+          </div>
+
+          <!-- 5. ANTAL ABER (NUMBER) -->
+          <div class="form-group">
+            <label for="count">Antal aber: *</label>
+            <input
+              type="number"
+              id="count"
+              name="count"
+              min="1"
+              max="100"
+              value="1"
+              required
+            />
+          </div>
+
+          <!-- 6. BESKRIVELSE (TEXTAREA) -->
+          <div class="form-group">
+            <label for="description">Beskriv situationen: *</label>
+            <textarea
+              id="description"
+              name="description"
+              rows="5"
+              placeholder="Fortæl hvad der skete..."
+              required
+            ></textarea>
+          </div>
+
+          <!-- 7. CHECKBOX -->
+          <div class="form-group checkbox-group">
+            <label class="checkbox-label">
+              <input type="checkbox" id="confirm" name="confirm" required />
+              Jeg bekræfter at informationen er korrekt
+            </label>
+          </div>
+
+          <!-- 8. SUBMIT BUTTON -->
+          <button type="submit" class="submit-btn">🚨 SEND NØDRAPPORT</button>
+        </form>
       </section>
       <section id="form-summary">
         <h2>Summary</h2>
@@ -46,15 +148,9 @@
       </section>
     </main>
     <footer>
-      <nav>
-        <ul>
-          <li><a href="index.html">Forside</a></li>
-          <li><a href="instruction.html">Nærkontakt</a></li>
-          <li><a href="register.html">Indberet</a></li>
-        </ul>
-      </nav>
+      <nav></nav>
     </footer>
     <script src="js/burger.js"></script>
-    <!-- <script src="js/main.js"></script> -->
+<script src="js/form.js"></script>
   </body>
 </html>
