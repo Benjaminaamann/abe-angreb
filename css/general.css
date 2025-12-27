@@ -67,12 +67,12 @@ h3 {
   font-size: var(--headline3-size);
 }
 
-main>h1 {
+main > h1 {
   width: calc(80% - 6rem);
 }
 
 /* NAVIGATION STRUCTURES */
-header>nav {
+header > nav {
   height: 100%;
   background-color: var(--color-menu-bg);
 }
@@ -99,7 +99,7 @@ nav a {
   height: 3.6rem;
 }
 
-#logotype-wrapper>a {
+#logotype-wrapper > a {
   color: var(--color-text-logotype);
   font-size: var(--font-logotype-size);
   font-weight: var(--font-weight-medium);
@@ -118,7 +118,7 @@ header nav li a {
 }
 
 /* Pilen efter menu-tekst */
-header>nav li>a:after {
+header > nav li > a:after {
   content: " \2192";
 }
 
@@ -134,4 +134,79 @@ nav a:active {
 /* FOOTER */
 footer a {
   font-size: 0.7rem;
+}
+
+/* ============================================
+   INTRODUCTION PAGE SPECIFIC GENERAL STYLES
+   ============================================ */
+
+.title-section h2 {
+  font-size: var(--headline1-size);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-headline-text-page);
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.subtitle {
+  font-size: var(--bodytext-size);
+  color: var(--color-text-secondary);
+  font-weight: var(--font-weight-regular);
+}
+
+/* Responsive tekst størrelser */
+@media (max-width: 768px) {
+  .title-section h2 {
+    font-size: 1.8rem;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+  }
+}
+
+/* ============================================
+   INTRODUCTION PAGE - TITLE SECTION FIX
+   ============================================ */
+
+#introduction .title-section {
+  padding-top: 40px;
+  padding-bottom: 30px;
+  margin-bottom: 30px;
+}
+
+#introduction .title-section h2 {
+  font-size: clamp(2rem, 5vw, 2.5rem);
+  line-height: 1.3;
+  margin-bottom: 15px;
+  padding: 0 20px;
+}
+
+#introduction .subtitle {
+  font-size: clamp(1rem, 2.5vw, 1.2rem);
+  line-height: 1.5;
+  padding: 0 20px;
+}
+
+/* ============================================
+   ACTIVE PAGE INDICATOR
+   ============================================ */
+
+/* Forside active */
+#frontpage header nav ul li:nth-child(1) a {
+  background-color: var(--color-link-active);
+  font-weight: var(--font-weight-bold);
+}
+
+/* Introduction active */
+#introduction header nav ul li:nth-child(2) a {
+  background-color: var(--color-link-active);
+  font-weight: var(--font-weight-bold);
+}
+
+/* Register active */
+#register header nav ul li:nth-child(3) a {
+  background-color: var(--color-link-active);
+  font-weight: var(--font-weight-bold);
 }

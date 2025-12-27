@@ -40,3 +40,111 @@
 .info-box:nth-of-type(2n) {
   background-color: var(--color-infobox-2-bg);
 }
+
+/* ============================================
+   INTRODUCTION PAGE - BUTTONS & HIGHLIGHTS
+   ============================================ */
+
+/* Knap gruppe under aben */
+.button-group {
+  display: flex;
+  flex: column;
+  gap: 15px;
+  width: 100%;
+}
+
+/* Abe knapper (grønne) */
+.ape-btn {
+  background-color: var(--color-btn-green);
+  color: var(--color-text-inverted);
+  border: none;
+  padding: 15px 25px;
+  font-size: var(--cta-text-size);
+  font-weight: var(--font-weight-medium);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  font-family: var(--font-family-sans);
+}
+
+.ape-btn:hover {
+  background-color: var(--color-btn-green-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.ape-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Content sections (skjult som standard) */
+.content-section {
+  display: none;
+  animation: fadeIn 0.4s ease-in;
+}
+
+.content-section.active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Highlight boxes (gul og grøn) */
+.highlight-box {
+  padding: 20px;
+  border-radius: var(--border-radius);
+  margin: 20px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.highlight-box.yellow {
+  background-color: var(--color-infobox-1-bg);
+  border-left: 5px solid var(--color-infobox-1-border);
+}
+
+.highlight-box.green {
+  background-color: var(--color-infobox-2-bg);
+  border-left: 5px solid var(--color-infobox-2-border);
+}
+
+.highlight-box h4 {
+  margin-top: 0;
+  font-size: var(--headline3-size);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-headline-text-page);
+}
+
+.highlight-box p {
+  margin-bottom: 0;
+  font-size: var(--bodytext-size);
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+}
+
+/* Responsive buttons */
+@media (max-width: 768px) {
+  .button-group {
+    gap: 10px;
+  }
+
+  .ape-btn {
+    padding: 12px 20px;
+    font-size: 1rem;
+  }
+
+  .highlight-box {
+    padding: 15px;
+    margin: 15px 0;
+  }
+}
